@@ -1,0 +1,22 @@
+Section 2 - Method Overloading:
+Answer: Varargs is better because it is more flexible. We can call it without creating an array first.
+Example: addDigitalVideoDisc(dvd1, dvd2, dvd3) instead of creating an array beforehand.
+
+Section 3 - Passing Parameters:
+Answer 1: Java is always pass by value. When calling swap(jungleDVD, cinderellaDVD), Java only copies the reference values into o1 and o2.
+Swapping o1 = o2 only swaps the local variables inside the swap method, it does not affect jungleDVD and cinderellaDVD outside the method.
+Therefore, the titles remain unchanged after the swap.
+
+Answer 2: Because changeTitle() modifies the content inside the object through dvd.setTitle(title). Both jungleDVD and dvd point to the same object in memory, so changing the content of the object takes effect outside the method.
+
+Section 5 - Classifier vs Instance Member:
+Answer: Class member (static): only one copy exists regardless of how many instances are created, shared among all objects.
+Instance member: each object has its own separate copy.
+Example: id is unique for each DVD object.
+
+Section 9 - String vs StringBuilder vs StringBuffer:
+Amswer: Actual results:
+   - operator: 537 ms (slowest, creates many new String objects -> garbage)
+   - StringBuilder: 3 ms (fastest, not thread-safe)
+   - StringBuffer: 5 ms (slightly slower than StringBuilder, thread-safe)
+   Conclusion: Use StringBuilder when thread-safety is not required, Use StringBuffer when thread-safety is needed, Avoid using + operator in large loops.
