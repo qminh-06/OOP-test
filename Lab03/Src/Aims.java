@@ -11,11 +11,11 @@ public class Aims {
         System.out.println("Total cost: " + cart.totalCost());
         cart.removeDigitalVideoDisc(dvd1);
         System.out.println("After remove: " + cart.totalCost());
-        cart.printCart();
+        cart.print();
 
         cart.sortByTitle();
 
         System.out.println("After sort:");
-        cart.printCart();
+        cart.print();
     }
 }
