@@ -1,0 +1,19 @@
+LAB 02
+1. Constructor Overloading
+Yes, Java allows constructor overloading. This means a class can have multiple constructors with different parameters. Each constructor must have a different parameter list (different number or type of parameters).
+Constructor overloading helps provide flexibility when creating objects. For example, we can create a DigitalVideoDisc object with only a title, or with full information such as title, category, director, length, and cost.
+2. Accessor Methods (Getter/Setter)
+Accessor methods (getters and setters) are used to control access to the internal data of an object, which supports encapsulation in object-oriented programming.
+Getters are used to retrieve the value of an attribute. They are safe because they do not allow modification of the data.
+Setters are used to modify the value of an attribute. However, setters should be used carefully because they can allow uncontrolled changes to the object’s data.
+Not all attributes should have setters. In some cases, data should only be modified through specific methods. For example, a bank account balance should not be changed directly using a setter, but through methods like deposit() or withdraw().
+In conclusion, getters are generally safe and commonly used, while setters should only be used when necessary to ensure data integrity.
+3. Reflection
+Reflection in Java is a feature that allows a program to inspect and modify its own structure and behavior at runtime. It can be used to examine classes, methods, and fields dynamically.
+However, reflection should be used carefully because it can break encapsulation and reduce performance.
+4. Summary
+In this lab, we implemented basic object-oriented programming concepts including:
+Classes and objects
+Constructor overloading
+Encapsulation using getters and setters
+Basic operations on a Cart such as add, remove, and calculate total cost
