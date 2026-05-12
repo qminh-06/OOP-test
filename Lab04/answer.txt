@@ -1,0 +1,23 @@
+Q1: The Media class should implement Comparable<Media>, since all media types (DVD, Book, CD) share the same base class and the sorting applies to all.
+Q2: Define one default ordering, e.g., by title then cost:
+   public int compareTo(Media other) {
+       int cmp = this.title.compareToIgnoreCase(other.title);
+       if (cmp != 0) return cmp;
+       return Float.compare(other.cost, this.cost);
+   }
+
+Q3: No, comparable only allows ONE natural ordering per class. To have multiple orderings (by title and by cost), we must use Comparator instead, which allows creating separate comparator objects.
+
+Q4: Override compareTo() in DigitalVideoDisc class:
+   @Override
+   public int compareTo(Media other) {
+       int cmp = this.getTitle().compareToIgnoreCase(other.getTitle());
+       if (cmp != 0) return cmp;
+       if (other instanceof DigitalVideoDisc) {
+           int lenCmp = Integer.compare(
+               ((DigitalVideoDisc) other).getLength(), this.getLength());
+           if (lenCmp != 0) return lenCmp;
+       }
+       return Float.compare(this.getCost(), other.getCost());
+   }
+   Or better: create a separate MediaComparatorForDVD implements Comparator<Media>.
