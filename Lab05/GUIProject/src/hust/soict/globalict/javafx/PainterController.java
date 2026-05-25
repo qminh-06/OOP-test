@@ -9,7 +9,7 @@ import javafx.event.ActionEvent;
 
 public class PainterController {
     @FXML
-    private Pane drawingAreaPane;  // fx:id phải khớp với trong FXML
+    private Pane drawingAreaPane; 
     @FXML
     void drawingAreaMouseDragged(MouseEvent event) {
         Circle newCircle = new Circle(
