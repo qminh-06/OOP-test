@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane 
+    prefHeight="480.0" 
+    prefWidth="640.0"
+    xmlns="http://javafx.com/javafx/17"
+    xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="hust.soict.globalict.javafx.PainterController">
+    <left>
+        <VBox
+            maxHeight="1.7976931348623157E308"
+            spacing="8.0"
+            BorderPane.alignment="CENTER_LEFT">
+
+            <padding>
+                <Insets right="8.0"/>
+            </padding>
+
+            <RadioButton
+                fx:id="radioPen"
+                text="Pen"
+                selected="true"/>
+
+            <RadioButton
+                fx:id="radioEraser"
+                text="Eraser"/>
+
+            <Button
+                maxWidth="1.7976931348623157E308"
+                onAction="#clearButtonPressed"
+                text="Clear"/>
+        </VBox>
+    </left>
+
+    <center>
+        <Pane 
+            fx:id="drawingAreaPane"
+            onMouseDragged="#drawingAreaMouseDragged"
+            style="-fx-background-color: white;"/>
+    </center>
+
+</BorderPane>
